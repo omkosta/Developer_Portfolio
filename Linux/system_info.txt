@@ -1,0 +1,23 @@
+BEGINNER DEVELOPER ECOSYSTEM PORTFOLIO
+
+Q1 – Linux System Profile
+
+Purpose:
+To understand basic Linux commands and collect system information.
+
+Operating System: Linux
+Shell: Bash
+
+Commands to be demonstrated:
+1. pwd – Display current directory
+2. ls – List files and directories
+3. whoami – Display current username
+4. date – Display current date and time
+5. uname -a – Display system information
+6. df -h – Display disk space
+7. free -h – Display memory information
+8. mkdir – Create a directory
+9. touch – Create a file
+10. cat – Display file contents
+
+Status: Documentation in progress.
